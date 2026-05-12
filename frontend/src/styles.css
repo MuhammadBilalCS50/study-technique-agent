@@ -1,0 +1,166 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #eef3fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #3956d8;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1;
+}
+
+.hero p:last-child {
+  width: min(720px, 100%);
+  margin: 18px auto 0;
+  color: #526078;
+  font-size: 1.08rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(28, 42, 79, 0.08);
+  border-radius: 22px;
+  box-shadow: 0 18px 45px rgba(25, 39, 80, 0.08);
+  padding: 24px;
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+}
+
+label {
+  font-weight: 700;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid #cdd7ee;
+  border-radius: 16px;
+  padding: 16px;
+  font: inherit;
+  line-height: 1.5;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #536dfe;
+  box-shadow: 0 0 0 4px rgba(83, 109, 254, 0.12);
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 14px 22px;
+  width: fit-content;
+  font: inherit;
+  font-weight: 800;
+  color: white;
+  background: #304ffe;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+h2, h3, p {
+  margin-top: 0;
+}
+
+.paths {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.path {
+  border: 1px solid #dce4f7;
+  border-radius: 18px;
+  padding: 16px;
+  background: #f8faff;
+}
+
+.path-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.path-header span {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #e8edff;
+  font-weight: 800;
+  color: #304ffe;
+}
+
+.recommendation {
+  background: #f7fff9;
+}
+
+.caution {
+  background: #fff9ee;
+}
+
+.error {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 16px;
+  color: #8a1f11;
+  background: #ffe9e5;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 850px) {
+  .paths {
+    grid-template-columns: 1fr;
+  }
+}
